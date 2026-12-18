@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maqueta landing de conversión</title>
-<meta name="claude:search" content="Maqueta genérica de una landing page de conversión en una sola página, en estilo wireframe gris con anotaciones azules que explican qué va en cada sección y por qué. Muestra dónde va el formulario, el titular, la prueba social, beneficios, pasos, testimonios, oferta, preguntas frecuentes y el cierre, sin enlaces que salgan de la página. Plantilla reutilizable para cualquier empresa.">
+<meta name="claude:search" content="Maqueta genérica de una landing page de conversión en una sola página, en estilo wireframe gris con anotaciones azules que explican qué va en cada sección y por qué. Muestra dónde va el formulario, el titular, la prueba social, beneficios, pasos, números, testimonios y el cierre, sin enlaces que salgan de la página. Plantilla reutilizable para cualquier empresa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -109,20 +109,6 @@ input,select{width:100%;min-height:46px;font-family:inherit;font-size:16px;paddi
 .who{display:flex;gap:12px;align-items:center;margin-top:auto}
 .who i{width:44px;height:44px;border-radius:50%;background:var(--box);flex:none}
 .who small{display:block;color:var(--mute)}
-
-/* oferta */
-.offer{border:2px solid var(--ink);border-radius:14px;padding:clamp(22px,4vw,40px);background:var(--bg)}
-.offer ul{padding:0;margin:0 0 20px;list-style:none;display:grid;gap:10px}
-.offer li{padding-left:28px;position:relative}
-.offer li::before{content:"+";position:absolute;left:0;font-weight:800;color:var(--cta)}
-.guar{display:flex;gap:14px;align-items:center;margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
-.guar i{width:48px;height:48px;border-radius:50%;background:var(--box);flex:none}
-
-/* faq */
-.faq .in{max-width:820px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:700;font-size:18px;min-height:28px}
-details p{margin:10px 0 0;color:var(--mute)}
 
 /* cierre */
 .final{background:var(--ink);color:var(--bg)}
@@ -255,40 +241,10 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-betwe
   </div>
 </section>
 
-<section class="band alt">
-  <div class="in">
-    <div class="n"><b>9 · Oferta</b><span>Qué se lleva exactamente al dejar sus datos, y qué le baja el riesgo (sin costo, sin compromiso, garantía). Es lo que empuja la decisión.</span></div>
-    <div class="offer g2">
-      <div>
-        <h2>Qué recibe hoy si deja sus datos</h2>
-        <ul>
-          <li>Entregable 1: ej. diagnóstico de su caso</li>
-          <li>Entregable 2: ej. demo con sus datos</li>
-          <li>Entregable 3: ej. propuesta a medida</li>
-        </ul>
-        <a class="btn" href="#form">CTA con la oferta</a>
-        <div class="guar"><i></i><span>Reductor de riesgo: "Sin costo y sin compromiso" o garantía.</span></div>
-      </div>
-      <div class="ph" style="height:260px"><span>Imagen de lo que recibe</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="faq band">
-  <div class="in">
-    <div class="n"><b>10 · Preguntas frecuentes</b><span>Responder las objeciones que frenan la conversión: precio, tiempo, dificultad, "¿sirve para mi caso?". Cuatro a seis preguntas.</span></div>
-    <h2>Preguntas frecuentes</h2>
-    <details><summary>Objeción de precio: ¿cuánto cuesta?</summary><p>Respuesta corta y honesta. Si no se publica el precio, explicar de qué depende.</p></details>
-    <details><summary>Objeción de tiempo: ¿cuánto tarda?</summary><p>Plazo concreto o rango.</p></details>
-    <details><summary>Objeción de esfuerzo: ¿qué tengo que hacer yo?</summary><p>Qué necesita aportar el cliente.</p></details>
-    <details><summary>Objeción de encaje: ¿sirve para mi empresa?</summary><p>Para quién es y para quién no.</p></details>
-  </div>
-</section>
-
 <section class="final band">
   <div class="in g2">
     <div>
-      <div class="n"><b>11 · Cierre</b><span>Repetir la promesa del hero y el formulario. Quien llegó hasta acá ya está convencido: no hacerlo volver arriba.</span></div>
+      <div class="n"><b>9 · Cierre</b><span>Repetir la promesa del hero y el formulario. Quien llegó hasta acá ya está convencido: no hacerlo volver arriba.</span></div>
       <h2>Repetir la promesa principal con urgencia o beneficio</h2>
       <p class="mute">Una línea que recuerda qué gana y que empezar no tiene riesgo.</p>
     </div>
@@ -306,7 +262,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-betwe
 <footer class="band" style="padding-block:24px">
   <div class="in">
     <div>
-      <div class="n" style="margin-bottom:10px"><b>12 · Pie</b><span>Mínimo y sin links que saquen de la página. Datos legales y de contacto como texto.</span></div>
+      <div class="n" style="margin-bottom:10px"><b>10 · Pie</b><span>Mínimo y sin links que saquen de la página. Datos legales y de contacto como texto.</span></div>
       <span>Razón social · Dirección · Teléfono · Email (como texto, sin enlace)</span>
     </div>
     <span>Política de privacidad (ventana dentro de la página)</span>
